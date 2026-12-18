@@ -1,0 +1,17 @@
+name: YTMtoIOS
+options:
+  bundleIdPrefix: com.personal
+targets:
+  MyYTM:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: YTMtoIOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.personal.myytm
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIBackgroundModes:
+          - audio
